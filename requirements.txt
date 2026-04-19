@@ -1,0 +1,8 @@
+torch
+torchvision
+pandas
+numpy
+Pillow
+matplotlib
+opencv-python
+albumentations>=1.3.0

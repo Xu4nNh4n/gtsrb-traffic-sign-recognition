@@ -1,0 +1,54 @@
+ STT | True ID | Pred ID |   Conf | Đúng | Tên biển báo (thực tế)
+-----+---------+---------+--------+------+------------------------------------
+   1 |       4 |       4 | 100.0% |    ✅ | Giới hạn tốc độ 70km/h
+   2 |      30 |      30 |  98.2% |    ✅ | Chú ý băng tuyết
+   3 |       2 |       2 |  99.9% |    ✅ | Giới hạn tốc độ 50km/h
+   4 |      26 |      26 |  99.7% |    ✅ | Tín hiệu đèn giao thông
+   5 |       2 |       2 |  99.6% |    ✅ | Giới hạn tốc độ 50km/h
+   6 |       0 |       0 | 100.0% |    ✅ | Giới hạn tốc độ 20km/h
+   7 |      25 |      25 | 100.0% |    ✅ | Công trường đang thi công
+   8 |      10 |      10 |  99.7% |    ✅ | Cấm vượt xe tải trên 3,5 tấn
+   9 |       5 |       5 |  98.1% |    ✅ | Giới hạn tốc độ 80km/h
+  10 |      13 |      13 | 100.0% |    ✅ | Nhường đường
+  11 |      12 |      12 | 100.0% |    ✅ | Đường ưu tiên
+  12 |      40 |      40 | 100.0% |    ✅ | Nơi giao nhau chạy theo vòng xuyến
+  13 |       1 |       1 |  99.4% |    ✅ | Giới hạn tốc độ 30km/h
+  14 |      12 |      12 | 100.0% |    ✅ | Đường ưu tiên
+  15 |      17 |      17 | 100.0% |    ✅ | Cấm đi ngược chiều
+  16 |       5 |       5 |  98.8% |    ✅ | Giới hạn tốc độ 80km/h
+  17 |      18 |      18 |  99.8% |    ✅ | Chú ý nguy hiểm
+  18 |       9 |       9 | 100.0% |    ✅ | Cấm vượt (xe cơ giới)
+  19 |       3 |       3 |  96.7% |    ✅ | Giới hạn tốc độ 60km/h
+  20 |      38 |      38 | 100.0% |    ✅ | Đi vòng sang phải (Tránh chướng ngại vật)
+  21 |      25 |      25 | 100.0% |    ✅ | Công trường đang thi công
+  22 |      35 |      35 | 100.0% |    ✅ | Bắt buộc đi thẳng
+  23 |       8 |       8 |  99.1% |    ✅ | Giới hạn tốc độ 120km/h
+  24 |      12 |      12 | 100.0% |    ✅ | Đường ưu tiên
+  25 |      10 |      10 |  99.7% |    ✅ | Cấm vượt xe tải trên 3,5 tấn
+  26 |       8 |       8 |  97.6% |    ✅ | Giới hạn tốc độ 120km/h
+  27 |      11 |      11 | 100.0% |    ✅ | Giao lộ – nhường đường
+  28 |       3 |       3 |  99.7% |    ✅ | Giới hạn tốc độ 60km/h
+  29 |       2 |       2 |  99.5% |    ✅ | Giới hạn tốc độ 50km/h
+  30 |       3 |       3 |  99.4% |    ✅ | Giới hạn tốc độ 60km/h
+  31 |       5 |       5 |  95.1% |    ✅ | Giới hạn tốc độ 80km/h
+  32 |       4 |       4 |  99.7% |    ✅ | Giới hạn tốc độ 70km/h
+  33 |      23 |      23 | 100.0% |    ✅ | Đường trơn trượt
+  34 |      15 |      15 |  99.8% |    ✅ | Cấm tất cả các loại phương tiện
+  35 |      25 |      25 | 100.0% |    ✅ | Công trường đang thi công
+  36 |      35 |      35 | 100.0% |    ✅ | Bắt buộc đi thẳng
+  37 |      33 |      33 | 100.0% |    ✅ | Bắt buộc rẽ phải
+  38 |      12 |      12 |  99.3% |    ✅ | Đường ưu tiên
+  39 |       6 |       6 |  74.1% |    ✅ | Hết giới hạn 80km/h
+  40 |       2 |       2 |  99.7% |    ✅ | Giới hạn tốc độ 50km/h
+  41 |      18 |      18 |  97.4% |    ✅ | Chú ý nguy hiểm
+  42 |       2 |       2 | 100.0% |    ✅ | Giới hạn tốc độ 50km/h
+  43 |      17 |      17 | 100.0% |    ✅ | Cấm đi ngược chiều
+  44 |       9 |       9 |  99.9% |    ✅ | Cấm vượt (xe cơ giới)
+  45 |      12 |      12 | 100.0% |    ✅ | Đường ưu tiên
+  46 |      38 |      38 | 100.0% |    ✅ | Đi vòng sang phải (Tránh chướng ngại vật)
+  47 |      15 |      15 |  99.9% |    ✅ | Cấm tất cả các loại phương tiện
+  48 |       0 |       0 | 100.0% |    ✅ | Giới hạn tốc độ 20km/h
+  49 |      38 |      38 | 100.0% |    ✅ | Đi vòng sang phải (Tránh chướng ngại vật)
+  50 |       2 |       2 |  99.9% |    ✅ | Giới hạn tốc độ 50km/h
+
+Kết quả: 50/50 đúng (100.0%)
